@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ThucTap\\WebDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\bangcap.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\bangcap.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\bangcap.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\bangcap.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\thongtinchung.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\thongtinchung.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\thongtinchung.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\thongtinchung.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\trangchu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\trangchu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\popup.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\popup.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\popup.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\popup.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\trangthai.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\trangthai.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\hopdong.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\hopdong.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\trangthai.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\trangthai.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\chucvu\u0026phongban.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\chucvu\u0026phongban.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\chucvu\u0026phongban.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\chucvu\u0026phongban.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\settingbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\settingbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\settingbar.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\settingbar.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\pages\\trangchu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\pages\\trangchu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|e:\\thuctap\\webdemo\\webdemo\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E60B960-D3E5-A34E-4898-CE83BDBB7460}|WebDemo\\WebDemo.csproj|solutionrelative:webdemo\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThongTinChung.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ThongTinChung.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\ThongTinChung.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ThongTinChung.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\ThongTinChung.razor",
+              "ViewState": "AgIAAJsAAAAAXP////8AwJ0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T01:30:05.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BangCap.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\BangCap.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\BangCap.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\BangCap.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\BangCap.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-18T02:12:07.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BangCap.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\BangCap.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\BangCap.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\BangCap.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\BangCap.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T02:11:45.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrangThai.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangThai.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\TrangThai.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangThai.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\TrangThai.razor.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAEAlwBAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-18T02:03:42.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrangThai.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangThai.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\TrangThai.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangThai.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\TrangThai.razor",
+              "ViewState": "AgIAAAQAAAAAnJmZmZkOwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T02:03:03.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SettingBar.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\SettingBar.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\SettingBar.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\SettingBar.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\SettingBar.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T15:56:23.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThongTinChung.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ThongTinChung.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\ThongTinChung.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ThongTinChung.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\ThongTinChung.razor.css",
+              "ViewState": "AgIAAD4AAADAXGZmZiYwwEoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T15:45:51.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SettingBar.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\SettingBar.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\SettingBar.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\SettingBar.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\SettingBar.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T15:07:03.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\App.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\App.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\App.razor",
+              "RelativeToolTip": "WebDemo\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:51:02.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\_Imports.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\_Imports.razor",
+              "RelativeToolTip": "WebDemo\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:49:35.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T14:28:12.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TrangChu.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangChu.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\TrangChu.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangChu.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\TrangChu.razor.css",
+              "ViewState": "AgIAACEAAADAZGZmZmYkwC4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T14:25:29.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrangChu.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangChu.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\TrangChu.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\TrangChu.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\TrangChu.razor",
+              "ViewState": "AgIAAF8AAABwmpmZmRkmwGcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T02:24:34.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T03:16:52.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChucVu\u0026PhongBan.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor.css",
+              "ViewState": "AgIAAEAAAADYzMzMzAwwwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-16T13:50:28.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChucVu\u0026PhongBan.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\ChucVu\u0026PhongBan.razor",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:49:33.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HopDong.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\HopDong.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\HopDong.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\HopDong.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\HopDong.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T03:00:38.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Popup.razor",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\Popup.razor",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\Popup.razor",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\Popup.razor",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\Popup.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T01:15:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Popup.razor.css",
+              "DocumentMoniker": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\Popup.razor.css",
+              "RelativeDocumentMoniker": "WebDemo\\Components\\Pages\\Popup.razor.css",
+              "ToolTip": "E:\\ThucTap\\WebDemo\\WebDemo\\Components\\Pages\\Popup.razor.css",
+              "RelativeToolTip": "WebDemo\\Components\\Pages\\Popup.razor.css",
+              "ViewState": "AgIAAAEAAAAAnZmZmZkOwBsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-16T01:26:31.062Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+﻿@page "/"
+<div class="page">
+    <div class="page-container">
+        <div class="page-top-container">
+            <div class="page-top-left"><h4 style="padding:0; margin-top:0.5rem">Employees</h4></div>
+            <div class="page-top-right">
+                <div class="btn-container">
+                    <button style="margin-left:1rem;" class="item-box"><i class="fa-regular fa-envelope"></i></button>
+                    <button style="margin-left:1rem;" class="item-box"><i class="fa-solid fa-phone-volume"></i></button>
+                    <button style="margin-left:1rem;" class="item-box"><i class="fa-solid fa-info"></i></button>
+                    <button style="margin-left:1rem;" class="item-box"><i class="fa-solid fa-gear"></i></button>       
+                </div>
+            </div>
+        </div>
+        <div class="row my-2">
+            <div class="col-3">
+                <div style="height:15vh" class="card">
+                    <div class="row m-1 my-4">
+                        <div class="col-8">
+                            <div style="height:8vh" class="card card border-0">
+                                <div class="row my-1">
+                                    <div class="row-12"><p style="margin:0; font-size:13px">Total Employees</p></div>
+                                </div>
+                                <div class="row ">
+                                    <div class="row-12"> <h4 style="color:green">1004</h4></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card d-flex justify-content-center align-items-center" style="height:8vh;background-color:#DEF5E6">
+                                <i class="fa-solid fa-person-falling-burst"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div style="height:15vh" class="card">
+                    <div class="row m-1 my-4">
+                        <div class="col-8">
+                            <div style="height:8vh" class="card card border-0">
+                                <div class="row my-1">
+                                    <div class="row-12"><p style="margin:0; font-size:13px">Total Employees Male</p></div>
+                                </div>
+                                <div class="row">
+                                    <div class="row-12"> <h4 style="color:blue">275</h4></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card d-flex justify-content-center align-items-center" style="height:8vh;background-color:#E2E8F6">
+                                <i class="fa-solid fa-person-drowning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div style="height:15vh" class="card">
+                    <div class="row m-1 my-4">
+                        <div class="col-8">
+                            <div style="height:8vh" class="card card border-0">
+                                <div class="row my-1">
+                                    <div class="row-12"><p style="margin:0; font-size:13px">Total Employees Female</p></div>
+                                </div>
+                                <div class="row">
+                                    <div class="row-12"> <h4 style="color:orange">722</h4></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card d-flex justify-content-center align-items-center" style="height:8vh; background-color:#F8EDE4">
+                                <i class="fa-solid fa-person-snowboarding"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div style="height:15vh" class="card">
+                    <div class="row m-1 my-4">
+                        <div class="col-8">
+                            <div style="height:8vh" class="card card border-0">
+                                <div class="row my-1">
+                                    <div class="row-12"><p style="margin:0; font-size:13px">Total Employees New</p></div>
+                                </div>
+                                <div class="row">
+                                    <div class="row-12"> <h4 style="color:red">0</h4></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card d-flex justify-content-center align-items-center" style="height:8vh; background-color:#D2BFC1;">
+                                <i class="fa-solid fa-person-snowboarding"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <Popup/>
+        <div class="table-container">
+           <table style="width:100%">
+             <thead>
+              <tr>
+                  <th width="40px"></th>
+                  <th width="60px">M</th>
+                  <th>Tên Nhân Viên</th>
+                  <th>Ngày cấp</th>
+                  <th>Pr Organnization Id</th>
+                  <th>Line Manager Id</th>
+                  <th>SDT di động</th>
+                  <th>Ngày vào công ty</th>
+                  <th>chức vụ</th>
+              </tr>
+             </thead>
+             <tbody>
+                 <tr>
+                     <td style="height:3rem">1</td>
+                     <td>2131</td>
+                     <td>Đức Tuấn</td>
+                     <td>Thục Linh</td>
+                     <td>Linh Anh</td>
+                     <td>Ngọc Linh</td>
+                     <td>Hải Linh</td>
+                     <td>Jimmy</td>
+                     <td>Sếp</td>
+                 </tr>
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="height:3rem">1</td>
+                        <td>2131</td>
+                        <td>Đức Tuấn</td>
+                        <td>Thục Linh</td>
+                        <td>Linh Anh</td>
+                        <td>Ngọc Linh</td>
+                        <td>Hải Linh</td>
+                        <td>Jimmy</td>
+                        <td>Sếp</td>
+                    </tr>
+
+                </tbody>
+           </table> 
+        </div>
+    </div>
+</div>
+@code {
+
+}

@@ -1,0 +1,141 @@
+.containerr[b-z668b3rjm1]{
+    width:100%;
+    height:29rem;
+    overflow:auto;
+}
+.top-header[b-z668b3rjm1] {
+    width: 100%;
+    height: 3rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom:0.5px solid black;
+}
+.top-header h4[b-z668b3rjm1]{
+    margin:0 0 0 1rem;
+}
+
+.input1-container[b-z668b3rjm1] {
+    width: 100%;
+    height: 35vh;
+    background-color: white;
+    display: flex;
+}
+.input1-container-right[b-z668b3rjm1] {
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    border-top:0.5px solid black;
+}
+.input1-container-left[b-z668b3rjm1] {
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    border-top: 0.5px solid black;
+}
+.input-container[b-z668b3rjm1] {
+    width: 100%;
+    height: 2rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+.input-container-all[b-z668b3rjm1] {
+    width: 95%;
+    height: auto;
+    background-color: white;
+    margin-top:1rem;
+}
+.text-name[b-z668b3rjm1] {
+    width: 40%;
+    display: flex;
+    justify-content: flex-start;
+}
+.input-name[b-z668b3rjm1]{
+    width:60%;
+    display:flex;
+    justify-content:end;
+}
+.container-input[b-z668b3rjm1] {
+    width: 100%;
+    height: 60vh;
+/*    overflow-y: auto;*/
+}
+.input2-container[b-z668b3rjm1] {
+    width: 100%;
+    height: 25vh;
+    background-color: white;
+    display: flex;
+    
+}
+
+.input2-container-left[b-z668b3rjm1] {
+    width: 30%;
+    height: 100%;
+    background-color: white;
+    margin-top:1rem;
+}
+.container-input2[b-z668b3rjm1] {
+    width: 95%;
+    height: 2rem;
+    background-color: white;
+    margin-left: 0.6rem;
+    display: flex;
+}
+.text-name2[b-z668b3rjm1]{
+    width:40%;
+
+}
+.input-name2[b-z668b3rjm1]{
+    width:60%;
+}
+
+.input2-container-right[b-z668b3rjm1] {
+    width: 70%;
+    height: 100%;
+    background-color: white;
+    margin-top: 1rem;
+}
+.input3-container[b-z668b3rjm1] {
+    width: 100%;
+    height: 30vh;
+    background-color: white;
+}
+.input3-container-top[b-z668b3rjm1]{
+    width:100%;
+    height:45%;
+    background-color:white;
+    display:flex;
+}
+.input3-container-left[b-z668b3rjm1] {
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    margin-top: 0.5rem;
+}
+.input3-container-right[b-z668b3rjm1] {
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+.input3-containerr-left[b-z668b3rjm1] {
+    width: 95%;
+    height: 100%;
+    background-color: white;
+}
+.input3-container-right[b-z668b3rjm1]{
+    display:flex;
+}
+.input-noicap[b-z668b3rjm1]{
+    width:95%;
+    height:4rem;
+}

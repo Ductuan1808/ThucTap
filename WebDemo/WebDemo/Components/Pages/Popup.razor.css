@@ -1,0 +1,66 @@
+﻿.modal-body-top-container {
+    width: 100%;
+    height: 4rem;
+    background-color: #F2F1EE;
+    display: flex;
+    align-items: center;
+    border-bottom: 0.5px solid black;
+    border-left: 0.5px solid black;
+}
+
+.modal-body-container {
+    width: 100%;
+    height: 80vh;
+    background-color: white;
+    display: flex;
+   
+}
+
+.popup-left-container {
+    width: 20%;
+    height: 100%;
+    background-color: white;
+    border-right:0.5px solid black;
+}
+.popup-right-container{
+    width:80%;
+    height:auto;
+    background-color:white;
+     
+}
+.ava-container {
+    width: 100%;
+    height: 8rem;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.ava-img{
+    width:40%;
+    height:70%;
+    background-color:beige;
+    border-radius:50%;
+}
+.van-tay-container {
+    width: 100%;
+    height: 5vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-select {
+    width: 100%;
+    height: 5vh;
+    text-align: left;
+    border: none;
+    background-color: white;
+}
+.btn-select:hover{
+    background-color:aqua;
+}
+.btn-form {
+    border-radius: 5px;
+    background-color: #D2DDDC;
+}

@@ -1,0 +1,83 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = WebDemo
+build_property.RootNamespace = WebDemo
+build_property.ProjectDir = E:\ThucTap\WebDemo\WebDemo\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\ThucTap\WebDemo\WebDemo
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-tskyn3zsdv
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-v3cqlmqivq
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/BangCap.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xCYW5nQ2FwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-kqp157vav6
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/ChucVu&PhongBan.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaHVjVnUmUGhvbmdCYW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-4mumvl6lwc
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/HopDong.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb3BEb25nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-d0aad8cwk8
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/Popup.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQb3B1cC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-tlwb70teso
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/SettingBar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xTZXR0aW5nQmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-u35jgu0g9c
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/ThongTinChung.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUaG9uZ1RpbkNodW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-z668b3rjm1
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/TrangChu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUcmFuZ0NodS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-o97q0v7tde
+
+[E:/ThucTap/WebDemo/WebDemo/Components/Pages/TrangThai.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUcmFuZ1RoYWkucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-kvy9hpu229

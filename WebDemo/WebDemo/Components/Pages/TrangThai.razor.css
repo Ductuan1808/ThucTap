@@ -1,0 +1,87 @@
+﻿table-container table, th, td {
+    border: 1px solid black;
+}
+
+.top-container {
+    width: 100%;
+    height: 3rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    overflow: auto;
+}
+
+.top-left-container {
+    width: 40%;
+    height: 80%;
+    background-color: white;
+    display: flex;
+}
+
+.top-right-container {
+    width: 60%;
+    height: 80%;
+    background-color: white;
+}
+
+.table-container {
+    width: 62.5vw;
+    height: 53vh;
+    background-color: white;
+    overflow: auto;
+}
+
+.end-page-container {
+    width: 100%;
+    height: 6vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    margin-top: 0.2rem;
+    border-top: 0.5px solid black;
+}
+
+.skip-container {
+    width: auto;
+    height: auto;
+    background-color: white;
+    display: flex;
+    gap: 3px;
+}
+
+#number {
+    width: 2.1rem;
+    height: 2rem;
+    background-color: #EDD9DD;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+
+.btn-skip {
+    border: none;
+    background-color: white;
+}
+
+.mucmoi-trang {
+    display: flex;
+    height: auto;
+    width: 65%;
+    align-items: flex-end;
+    margin-left: 0.6rem;
+    background-color: white;
+}
+
+.table-container table {
+    min-width: 1200px;
+}
+
+#number-page {
+    width: auto;
+    background-color: white;
+}
+
+.btn-form {
+    border-radius: 5px;
+    background-color: #D2DDDC;
+}

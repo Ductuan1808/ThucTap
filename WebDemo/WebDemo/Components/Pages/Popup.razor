@@ -1,0 +1,77 @@
+﻿<div class="modal" id="Modal1">
+            <div class="modal-dialog modal-dialog modal-xl modal-dialog-scrollable ">
+                <div class="modal-content">         
+                    <div class="modal-header">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                        <div class="modal-body-top-container">
+                <button class="btn-form" style="height:75%;width:auto;margin-left:1rem"><i class="fa-regular fa-floppy-disk"></i>Save</button>
+                <button class="btn-form" style="height:75%;width:auto;margin-left:0.5rem"><i class="fa-solid fa-share"></i>Quét dữ liệu</button>
+                <button class="btn-form" style="height:75%;width:auto;margin-left:0.5rem"><i class="fa-solid fa-print"></i>Print</button>
+                <button class="btn-form" style="height:75%;width:auto;margin-left:0.5rem"><i class="fa-solid fa-xmark "></i>Close</button>
+                        </div>
+                        <div class="modal-body-container">
+                            <div class="popup-left-container">
+                                <div class="ava-container"><div class="ava-img"></div></div>
+                                <div class="van-tay-container"><button style="border-radius:5px; background-color:#D8DEEA;padding:0 5px 0 5px">Lấy dấu vân tay</button></div>
+                                <div><button type="button" class="btn-select" @onclick="TtinChung">Thông tin chung</button></div>
+                                <div><button type="button" class="btn-select" @onclick="HopDongg">Hợp Đồng</button></div>      
+                                <div><button type="button" class="btn-select" @onclick="ChucVu">Chức Vụ</button></div>
+                                <div><button type="button" class="btn-select" @onclick="TrangThaii">Trạng thái</button></div>
+                                <div><button type="button" class="btn-select" @onclick="BangCap">Bằng cấp</button></div>
+                            </div>
+                           <div class="popup-right-container">
+                             @switch (paGe){
+                               case "ThongTinChung":
+                                <ThongTinChung />
+                                 break;
+                               case "HopDong":
+                                <HopDong />
+                                 break;
+                               case "ChucVuPhongBan":
+                                <ChucVu_PhongBan />
+                                 break;
+                               case "TrangThai":
+                                <TrangThai />
+                                 break;
+                               case "BangCap":
+                                <BangCap />
+                                 break;
+                               }
+                          </div>
+                        </div>   
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-3">
+                <div style="height:7vh" class="card">
+                    <div class="row my-1">
+                        <div class="col-6">
+                            <div style="height:5.5vh" class="card">
+                                <button  data-bs-toggle="modal" data-bs-target="#Modal1">Add</button>
+                            </div>
+                        </div>
+                        <div class="col-6"><div style="height:5.5vh" class="card"><button>Delete</button></div></div>
+                    </div>
+                </div>
+            </div>   
+        </div>
+
+@code {
+    private string paGe="ThongTinChung";
+    public void TtinChung()
+    {
+        paGe = "ThongTinChung";
+       
+    }
+    public void HopDongg(){ paGe = "HopDong"; }
+    public void ChucVu() { paGe = "ChucVuPhongBan";}
+    public void TrangThaii() { paGe = "TrangThai"; }
+    public void BangCap() { paGe = "BangCap"; }
+}
+

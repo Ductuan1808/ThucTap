@@ -1,0 +1,43 @@
+
+
+.top[b-u35jgu0g9c] {
+    width: 97%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #F8F7F3;
+   
+}
+
+.top-left-container[b-u35jgu0g9c] {
+    background-color: #F8F7F3;
+    width: 50%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+
+.top-right-container[b-u35jgu0g9c] {
+    background-color: #F8F7F3;
+    width: 50%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.item-box[b-u35jgu0g9c] {
+    width: 2.7rem;
+    height: 2.7rem;
+    border-radius: 12%;
+    border: none;
+    background-color: #ECECEE;
+}
+
+.top-right[b-u35jgu0g9c] {
+    width: auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #F8F7F3;
+}
