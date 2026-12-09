@@ -1,0 +1,12 @@
+[2026-11-22 08:00:00] [HeThong] Khoi tao du lieu mau cho website Aura Spa & Hair Salon.
+[2026-11-22 09:10:00] [DangNhap] Tai khoan 'khach1' (Trần Thị Thu Nga) dang nhap thanh cong.
+[2026-11-23 10:00:00] [Admin] Quan tri vien 'admin' xac nhan lich hen #1 cua khach Trần Thị Thu Nga.
+[2026-11-24 17:42:16] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 128
+[2026-11-24 18:02:21] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 129
+[2026-11-24 18:03:55] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 130
+[2026-11-27 17:24:47] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 132
+[2026-12-09 22:12:36] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 133
+[2026-12-09 22:18:47] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 134
+[2026-12-09 22:18:51] [DangNhap] Tai khoan 'admin' (Nguyễn Quản Trị (Admin) - Quyen: Admin) dang nhap thanh cong.
+[2026-12-09 22:27:13] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 138
+[2026-12-09 22:30:57] [HeThong] Khoi dong ung dung Web Aura Spa & Salon. Tong luot truy cap hien tai: 139

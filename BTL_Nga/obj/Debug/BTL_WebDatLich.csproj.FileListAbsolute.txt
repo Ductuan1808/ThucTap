@@ -1,0 +1,7 @@
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\bin\BTL_WebDatLich.dll.config
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\bin\BTL_WebDatLich.dll
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\bin\BTL_WebDatLich.pdb
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\obj\Debug\BTL_WebDatLich.csproj.AssemblyReference.cache
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\obj\Debug\BTL_WebDatLich.csproj.CoreCompileInputs.cache
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\obj\Debug\BTL_WebDatLich.dll
+C:\Users\duc84\OneDrive\Documents\BTL_Nga\obj\Debug\BTL_WebDatLich.pdb
